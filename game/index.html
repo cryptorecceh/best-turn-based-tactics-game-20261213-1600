@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOWTIDE LEGION — Reef Tactics</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">🏮 LOWTIDE LEGION <span>Reef Tactics</span></div>
+    <div id="objective" title="Mission objective">—</div>
+    <div id="roundInfo">Round 1</div>
+    <div id="tideInfo" title="The tide changes the battlefield every round">🌙 Low Tide</div>
+    <div class="topButtons">
+      <button id="btnHelp" title="Help / codex (H)">? Help</button>
+      <button id="btnMute" title="Mute (M)">🔊</button>
+      <button id="btnRestart" title="Restart mission (R)">↻ Restart</button>
+      <button id="btnCampaign" title="Back to campaign map">🗺 Campaign</button>
+    </div>
+  </header>
+
+  <div id="queueBar">
+    <div id="queueLabel">TURN<br>ORDER</div>
+    <div id="queue"></div>
+    <div id="phaseBanner">Your move</div>
+  </div>
+
+  <div id="mainRow">
+    <div id="boardWrap">
+      <canvas id="board" width="768" height="512" aria-label="Tactics board: click a highlighted tile to move, click a foe in range to attack"></canvas>
+      <div id="boardHint">Click blue tile = move · red foe = attack · 1-4 abilities · Space = end unit</div>
+    </div>
+    <aside id="sidePanel">
+      <div id="unitCard"></div>
+      <div id="forecast"></div>
+      <div id="actionBar"></div>
+      <div id="logBox"><div id="logTitle">⚔ Battle Log</div><div id="log"></div></div>
+    </aside>
+  </div>
+
+  <div id="screenOverlay"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
